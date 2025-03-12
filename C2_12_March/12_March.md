@@ -42,6 +42,6 @@
 ## ML's role in large system software
 
 ML can be an intelligent block in a large system.
-![Large System with ML model](/12_March/image.png)
+![Large System with ML model](/C2_12_March/image.png)
 
 ##
