@@ -30,10 +30,12 @@
 - Given data and its label we need to find a function, so when we have a new data point we should be able to predict the label correctly
 
 ### Feature extraction
+
 - Find x corresponding to an entity. Let denote by I
 - Find a parameterized function f, which can make the right predictions and predictions be denoted by y.
 
 ###
+
 - In a ML algorithm, we try to find a program which could've generated the given data and this program should be able to be run on future data.
 - This program should've learnt patterns inherent on past data.
 - Data(X) + Output(Y) -> Computer -> Program
