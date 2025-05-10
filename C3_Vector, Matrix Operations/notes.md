@@ -45,15 +45,15 @@
 
 **1) Rotation**
 - Rotates a vector around the origin through an angle $\theta$
-- $ R(\theta) = \begin{bmatrix} cos\theta & -sin\theta \\ sin\theta & cos\theta \end{bmatrix} $
+- $R(\theta) = \begin{bmatrix} cos\theta & -sin\theta \\ sin\theta & cos\theta \end{bmatrix}$
 
 **2) Scaling**
 - Resizing a vector
 - For increasing or decreasing the size of an object
-- $ S(S_x, S_y) = \begin{bmatrix} S_x & 0 \\ 0 & S_y \end{bmatrix} $
+- $S(S_x, S_y) = \begin{bmatrix} S_x & 0 \\ 0 & S_y \end{bmatrix}$
 - Eg: Zoom in and Zoom out
 
 **3) Translation**
 - Shifting a vector upto a certain distance
 - Moving a vector from one position to another without changing it direction
-- $ T(x, y) = \begin{bmatrix} 1 & 0 & t_x \\ 0 & 1 & t_y \\ 0 & 0 & 1 \end{bmatrix}$
+- $T(x, y) = \begin{bmatrix} 1 & 0 & t_x \\ 0 & 1 & t_y \\ 0 & 0 & 1 \end{bmatrix}$

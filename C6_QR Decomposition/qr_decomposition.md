@@ -4,7 +4,7 @@ Here the given matrix (A) is decomposed into Orthogonal matrix (Q) and upper tri
 
 Orthogonal matrix is that matrix where, $ QQ^T = I $
 
-Example: $ A =  \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$ Find Q and R.
+Example: $A =  \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$ Find Q and R.
 
 Solution:
 
