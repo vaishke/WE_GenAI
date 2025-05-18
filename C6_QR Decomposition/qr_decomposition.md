@@ -2,21 +2,21 @@
 
 Here the given matrix (A) is decomposed into Orthogonal matrix (Q) and upper triangular matrix (R).
 
-Orthogonal matrix is that matrix where, $ QQ^T = I $
+Orthogonal matrix is that matrix where, $QQ^T = I$
 
-Example: $A =  \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$ Find Q and R.
+**Example:** $A =  \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$ Find Q and R.
 
-Solution:
+**Solution:**
 
-Step 1: calculate the first column of $q_1$ 
+**Step 1: calculate the first column of $q_1$** 
 
 $a_{1} = \begin{bmatrix} 1 \\ 1 \end{bmatrix}$
 
-find its norm = $ ||a_1|| = \sqrt{1^2 + 1^2} = \sqrt{2} $
+find its norm = $||a_1|| = \sqrt{1^2 + 1^2} = \sqrt{2}$
 
 normalize $a_1$,
 
-$q_1 = \frac{q_1}{||a_1||} = \frac{1}{\sqrt{2}} \begin{bmatrix} 1 \\ 1 \end{bmatrix} = \begin{bmatrix} \frac{1}{ \sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{bmatrix} $
+$q_1 = \frac{q_1}{||a_1||} = \frac{1}{\sqrt{2}} \begin{bmatrix} 1 \\ 1 \end{bmatrix} = \begin{bmatrix} \frac{1}{ \sqrt{2}} \\ \frac{1}{\sqrt{2}} \end{bmatrix}$
 
 $a_{2} = \begin{bmatrix} 1 \\ -1 \end{bmatrix}$
 
@@ -34,3 +34,28 @@ $q_2 = \frac{a_2}{||a_2||} = \frac{1}{\sqrt{2}} \begin{bmatrix} 1 \\ -1 \end{bma
 
 
 $Q = \begin{bmatrix} \frac{1}{ \sqrt{2}} & \frac{1}{ \sqrt{2}} \\ \frac{1}{\sqrt{2}} & -\frac{1}{ \sqrt{2}} \end{bmatrix}$
+
+**Step 2: calculate $R$** 
+
+$A = QR \rArr R = Q^TA$
+
+$$
+\begin{bmatrix} 
+\frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} \\
+\frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{2}} 
+\end{bmatrix}
+\begin{bmatrix} 
+1 & 1 \\
+1 & -1 
+\end{bmatrix}
+=
+\begin{bmatrix} 
+\frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} - \frac{1}{\sqrt{2}} \\
+\frac{1}{\sqrt{2}} - \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}} 
+\end{bmatrix}
+=
+\begin{bmatrix} 
+\sqrt{2} & 0 \\
+0 & \sqrt{2} 
+\end{bmatrix}
+$$
